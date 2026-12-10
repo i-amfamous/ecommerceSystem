@@ -668,6 +668,13 @@ body {
     background: #b88655;
 }
 
+#social-links img {
+    display: block;
+    width: 18px;
+    height: 18px;
+    filter: brightness(0) invert(1);
+}
+
 #copyright {
     padding: 24px 0 0;
     margin: 0;
