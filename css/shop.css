@@ -217,6 +217,10 @@ body {
         padding: 36px 20px 44px;
     }
 
+    .hero-secondary-link {
+        display: none;
+    }
+
     .hero-image-frame {
         aspect-ratio: 1 / 1.1;
     }
