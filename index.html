@@ -3,42 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-Commerce System</title>
+    <title>Aurelle | Everyday Style</title>
     <link rel="stylesheet" href="./css/index.css">
 </head>
 <body>
-    <div id="first">
-    <nav id="navigations">
-         <ul>
-           <li><a href="index.html">HOME</a></li>
-           <li><a href="shop.html">SHOP</a></li>
-           <li> <a href="collections.html">COLLECTIONS</a></li>
-           <li> <a href="newarrival.html">NEW ARRIVALS</a></li>
-           <li> <a href="brands.html">BRANDS</a></li>
-           <li> <a href="carts.html">CARTS</a></li>
-            <p id="cart-counter">0</p>
+    <nav id="navigations" aria-label="Main navigation">
+        <a class="brand-name" href="index.html">AURELLE</a>
+        <input
+            id="menu-toggle"
+            class="menu-toggle-checkbox"
+            type="checkbox"
+            aria-label="Toggle navigation menu"
+            aria-controls="primary-navigation"
+        >
+        <label class="menu-toggle" for="menu-toggle">
+            <img class="menu-icon" src="./img/menu-line.svg" alt="">
+        </label>
+        <ul id="primary-navigation" class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="shop.html">SHOP</a></li>
+            <li><a href="collections.html">COLLECTIONS</a></li>
+            <li><a href="newarrival.html">NEW ARRIVALS</a></li>
+            <li><a href="brands.html">BRANDS</a></li>
+            <li class="cart-nav-item">
+                <a class="cart-link" href="carts.html">
+                    <img class="cart-icon" src="./img/shopping-cart-2-line.svg" alt="">
+                    <span>CART</span>
+                    <span id="cart-counter">0</span>
+                </a>
+            </li>
         </ul>
     </nav>
-    
-    </div>
+
     <section id="first-section">
         <div id="hero-content">
             <div id="hero-text">
-        <p> NEW COLLECTIONS</p>
-        <h1> Elevate your everyday  style </h1>
-       <p>discover timeless products crafted with premium quality and attention to deatails.</p>
-        <a href="shop.html" id="shop-button">SHOP NOW</a>
-       </div>
+                <h1>Elevate your everyday style</h1>
+                <p>Discover timeless products crafted with premium quality and attention to detail.</p>
+                <a href="shop.html" id="shop-button">SHOP NOW</a>
+            </div>
 
-       <div id="hero-image">
-        <img src="./img/bag.jpeg" alt="bag">
-        <img src="./img/shoe.jpeg" alt="shoe">
-        <img src="./img/men shoe.jpeg" alt="men shoe">
-        <img src="./img/dress.jpeg" alt="dress">
-        <img src="./img/wig.jpeg" alt="wig">
-        <img src="./img/casual.jpeg" alt="casual">
-       </div>
-       </div>
+            <div id="hero-image">
+                <img src="./img/bag.jpeg" alt="Handbag">
+                <img src="./img/shoe.jpeg" alt="Women's shoe">
+                <img src="./img/men shoe.jpeg" alt="Men's shoe">
+                <img src="./img/dress.jpeg" alt="Dress">
+                <img src="./img/wig.jpeg" alt="Wig">
+                <img src="./img/casual.jpeg" alt="Casual outfit">
+            </div>
+        </div>
     </section>
 </body>
 </html>
