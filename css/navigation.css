@@ -1,0 +1,133 @@
+#navigations {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    width: min(1280px, 100%);
+    min-height: 78px;
+    margin: 0 auto;
+    padding: 16px clamp(20px, 5vw, 64px);
+    background-color: #fff;
+}
+
+#navigations .brand-name {
+    color: #222;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+}
+
+#navigations ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(16px, 2.4vw, 32px);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#navigations .menu-toggle-checkbox,
+#navigations .menu-toggle {
+    display: none;
+}
+
+#navigations .menu-toggle {
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border: 1px solid #e3ddd5;
+    border-radius: 6px;
+    background: #fff;
+    color: #222;
+    cursor: pointer;
+}
+
+#navigations .menu-toggle img {
+    display: block;
+    width: 22px;
+    height: 22px;
+}
+
+#navigations .menu-toggle-checkbox:focus-visible + .menu-toggle {
+    outline: 2px solid #9a6b3f;
+    outline-offset: 3px;
+}
+
+#navigations .menu-toggle-checkbox:checked + .menu-toggle {
+    border-color: #b88655;
+    background-color: #f6f3ef;
+}
+
+#navigations a {
+    color: #222;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+
+#navigations a:hover {
+    color: #b88655;
+}
+
+@media (max-width: 760px) {
+    #navigations {
+        position: relative;
+        flex-wrap: wrap;
+        gap: 0;
+        min-height: 70px;
+        padding: 12px 20px;
+    }
+
+    #navigations .menu-toggle-checkbox {
+        display: block;
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+
+    #navigations .brand-name {
+        margin-right: auto;
+        font-size: 20px;
+    }
+
+    #navigations .menu-toggle {
+        display: inline-flex;
+    }
+
+    #navigations .nav-links {
+        display: none;
+        flex: 0 0 100%;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 0 4px;
+    }
+
+    #navigations .menu-toggle-checkbox:checked ~ .nav-links {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #navigations .nav-links li {
+        border-top: 1px solid #eee9e2;
+    }
+
+    #navigations .nav-links a {
+        display: block;
+        padding: 13px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    #navigations {
+        padding: 12px 16px;
+    }
+}
