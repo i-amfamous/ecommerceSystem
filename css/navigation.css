@@ -1,13 +1,17 @@
 #navigations {
+    position: sticky;
+    top: 0;
+    z-index: 900;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 32px;
-    width: min(1280px, 100%);
+    width: 100%;
     min-height: 78px;
-    margin: 0 auto;
+    margin: 0;
     padding: 16px clamp(20px, 5vw, 64px);
     background-color: #fff;
+    box-shadow: 0 4px 18px rgba(34, 30, 25, 0.06);
 }
 
 #navigations .brand-name {
@@ -16,6 +20,53 @@
     font-weight: bold;
     letter-spacing: 0.16em;
     text-decoration: none;
+}
+
+#navigations .cart-trigger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #e8dfd4;
+    border-radius: 999px;
+    background: #fff;
+    color: #292621;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#navigations .cart-trigger:hover {
+    border-color: #b88655;
+    background: #f8f5f0;
+}
+
+#navigations .cart-trigger:focus-visible {
+    outline: 2px solid #9a6b3f;
+    outline-offset: 3px;
+}
+
+#navigations .cart-trigger img {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+#navigations .cart-count {
+    display: grid;
+    place-items: center;
+    min-width: 21px;
+    height: 21px;
+    padding: 0 5px;
+    border-radius: 50%;
+    background: #b88655;
+    color: #fff;
+    font-size: 11px;
+    line-height: 1;
 }
 
 #navigations ul {
@@ -75,7 +126,6 @@
 
 @media (max-width: 760px) {
     #navigations {
-        position: relative;
         flex-wrap: wrap;
         gap: 0;
         min-height: 70px;
@@ -99,8 +149,18 @@
         font-size: 20px;
     }
 
+    #navigations .nav-links {
+        order: 4;
+    }
+
+    #navigations .cart-trigger {
+        order: 2;
+        margin-right: 10px;
+    }
+
     #navigations .menu-toggle {
         display: inline-flex;
+        order: 3;
     }
 
     #navigations .nav-links {

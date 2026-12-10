@@ -64,80 +64,48 @@ body {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 18px 26px;
+    gap: 24px;
 }
 
 .hero .hero-button {
-    display: inline-block;
-    padding: 15px 32px;
-    background: #b88655;
-    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 22px;
+    background: #f4eee5;
+    color: #292621;
     text-decoration: none;
     font-family: inherit;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    transition: background-color 0.25s ease, transform 0.2s ease;
-    border-radius: 2px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+    border-radius: 0;
 }
 
 .hero .hero-button:hover {
-    background: #8d7359;
-    transform: translateY(-2px);
-}
-
-.hero .hero-button:active {
-    transform: translateY(0);
+    background: #fff;
 }
 
 .hero .hero-button:focus-visible,
-.hero-secondary-link:focus-visible,
-.hero-highlights a:focus-visible {
+.hero-secondary-link:focus-visible {
     outline: 2px solid #e4c39c;
     outline-offset: 4px;
 }
 
 .hero-secondary-link {
     display: inline-block;
-    color: #f5ede2;
+    color: rgba(255, 255, 255, 0.86);
     text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding-bottom: 4px;
-    border-bottom: 1px solid rgba(228, 195, 156, 0.45);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.42);
     transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .hero-secondary-link:hover {
-    color: #e4c39c;
-    border-color: #e4c39c;
-}
-
-.hero-highlights {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    margin-top: 36px;
-    padding-top: 22px;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
-    font-size: 12px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.42);
-}
-
-.hero-highlights a {
-    color: rgba(255, 255, 255, 0.78);
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.hero-highlights a:hover {
-    color: #e4c39c;
+    color: #fff;
+    border-color: #fff;
 }
 
 .hero-media {
@@ -201,8 +169,7 @@ body {
         margin-right: auto;
     }
 
-    .hero-actions,
-    .hero-highlights {
+    .hero-actions {
         justify-content: center;
     }
 
