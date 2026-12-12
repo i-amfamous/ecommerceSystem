@@ -1,0 +1,272 @@
+{
+  "bags": [
+     {"id": 1,
+    "name": "Classic Leather Handbag",
+    "price": 180, 
+    "description": "A stylish leather handbag for everyday use.",
+    "image": "https://pin.it/6Bzbs954N"},
+
+    {"id": 2,
+     "name": "Ladies Shoulder Bag",
+      "price": 150, 
+      "description": "A fashionable shoulder bag for everyday outings.",
+       "image": "https://pin.it/6Bzbs954N"},
+
+    {"id": 3,
+     "name": "Luxury Tote Bag", 
+     "price": 220, 
+     "description": "A spacious tote bag with an elegant design.", 
+     "image": "https://pin.it/30ynjJmYI"},
+
+    {"id": 4,
+     "name": "Mini Crossbody Bag", 
+     "price": 120, 
+     "description": "A compact crossbody bag for carrying essentials.", 
+     "image": "https://pin.it/24CyK8l8P"},
+
+    {"id": 5, 
+    "name": "Women's Backpack",
+     "price": 200, 
+     "description": "A comfortable backpack for school and travel.",
+      "image": "https://pin.it/6BsblKyQz"},
+
+    {"id": 6,
+     "name": "Designer Clutch Bag",
+      "price": 160, 
+      "description": "A beautiful clutch for parties and special occasions.",
+       "image": "https://pin.it/6zpk4pnWt"},
+
+    {"id": 7, 
+    "name": "Travel Duffel Bag", 
+    "price": 280, 
+    "description": "A spacious bag suitable for weekend trips.",
+     "image": "https://pin.it/6zpk4pnWt"},
+
+    {"id": 8, 
+    "name": "Quilted Handbag",
+     "price": 190, 
+     "description": "A stylish quilted handbag with a modern look.", 
+     "image": "https://pin.it/1Y3jk9RRP"},
+
+    {"id": 9, 
+    "name": "Canvas Shopping Bag", 
+    "price": 80, 
+    "description": "A reusable canvas bag for shopping and daily errands.", 
+    "image": "https://pin.it/4WO3bjl3C"},
+
+    {"id": 10,
+     "name": "Bucket Bag", 
+     "price": 170, 
+     "description": "A trendy bucket bag with a spacious interior.",
+      "image": "https://pin.it/3xeSZm41H"},
+
+    {"id": 11, 
+    "name": "Men's Messenger Bag",
+     "price": 210, 
+     "description": "A practical messenger bag for work and everyday use.", 
+     "image": "https://pin.it/6CX8O5wJv"},
+
+    {"id": 12,
+     "name": "Laptop Bag",
+      "price": 250,
+       "description": "A protective bag designed for carrying laptops.", 
+       "image": "https://pin.it/20JVsbC0P"},
+
+    {"id": 13,
+     "name": "Woven Straw Bag", 
+     "price": 140,
+      "description": "A lightweight woven bag for casual outings.", 
+      "image": "https://pin.it/7ig8HVwzJ"},
+
+    {"id": 14,
+     "name": "Bowling Handbag", 
+     "price": 230,
+      "description": "A fashionable structured handbag for everyday styling.",
+       "image": "https://pin.it/7CyqrKuUn"},
+
+    {"id": 15,
+     "name": "Evening Bag", "price": 175, 
+     "description": "An elegant evening bag for formal events.",
+      "image": "https://pin.it/3ojFgbsfG"},
+
+    {"id": 16, 
+    "name": "Leather Tote Bag",
+     "price": 300,
+      "description": "A premium leather tote for work and outings.", 
+      "image": "https://pin.it/2wrVA8GzA"},
+
+    {"id": 17,
+     "name": "Mini Backpack",
+      "price": 135, 
+      "description": "A small fashionable backpack for everyday essentials.", 
+      "image": "https://pin.it/7yVbuCv4q"},
+
+    {"id": 18, 
+    "name": "Gym Sports Bag", 
+    "price": 190, 
+    "description": "A durable sports bag for gym and fitness activities.",
+     "image": "https://pin.it/7CytSEGzs"},
+
+    {"id": 19, 
+    "name": "Half-Moon Shoulder Bag",
+     "price": 165,
+      "description": "A modern curved shoulder bag for casual styling.", 
+      "image": "https://pin.it/4FzKTaHN3"},
+
+    {"id": 20,
+     "name": "Structured Satchel Bag", 
+     "price": 240, 
+     "description": "A structured satchel suitable for work and outings.", 
+     "image": "https://pin.it/1WVGFuvBQ"}
+  ],
+  
+  
+  
+
+"shoes": [
+{
+  "id": 21,
+  "name": "Classic White Sneakers",
+  "price": 250,
+  "description": "Comfortable white sneakers for everyday wear.",
+  "image": "https://pin.it/5kYjCUO27"
+},
+{
+  "id": 22,
+  "name": "Elegant Women's Heels",
+  "price": 220,
+  "description": "Stylish heels perfect for parties and special occasions.",
+  "image": "https://pin.it/4OQCjq0DJ"
+},
+{
+  "id": 23,
+  "name": "Men's Leather Loafers",
+  "price": 280,
+  "description": "Smart leather loafers suitable for formal and casual outfits.",
+  "image": "https://pin.it/4TGm7GgtC"
+},
+{
+  "id": 24,
+  "name": "Women's Flat Sandals",
+  "price": 120,
+  "description": "Lightweight flat sandals for comfortable everyday use.",
+  "image": "https://pin.it/3VmdlxvvT"
+},
+{
+  "id": 25,
+  "name": "Running Sports Shoes",
+  "price": 300,
+  "description": "Lightweight sports shoes designed for running and exercise.",
+  "image": "https://pin.it/6IpwAUMGz"
+},
+{
+  "id": 26,
+  "name": "Classic Black Boots",
+  "price": 350,
+  "description": "Fashionable black boots suitable for different occasions.",
+  "image": "https://pin.it/NVkqwR3nX"
+},
+{
+  "id": 27,
+  "name": "Men's Casual Sneakers",
+  "price": 270,
+  "description": "Trendy casual sneakers for everyday activities.",
+  "image": "https://pin.it/5Zrg1gkbD"
+},
+{
+  "id": 28,
+  "name": "Women's Ballet Flats",
+  "price": 140,
+  "description": "Simple and elegant flats for comfortable daily wear.",
+  "image": "https://pin.it/4tFJ8hFPb"
+},
+{
+  "id": 29,
+  "name": "High Heel Sandals",
+  "price": 230,
+  "description": "Elegant heeled sandals for parties and outings.",
+  "image": "https://pin.it/3BLjCm1AY"
+},
+{
+  "id": 30,
+  "name": "Men's Formal Shoes",
+  "price": 320,
+  "description": "Classic formal shoes for office and special events.",
+  "image": "https://pin.it/249wCjrcp"
+},
+{
+  "id": 31,
+  "name": "Women's Ankle Boots",
+  "price": 290,
+  "description": "Stylish ankle boots for modern everyday outfits.",
+  "image": "https://pin.it/1WgWmEOEb"
+},
+{
+  "id": 32,
+  "name": "Slip-On Canvas Shoes",
+  "price": 160,
+  "description": "Easy-to-wear canvas shoes for casual outings.",
+  "image": "https://pin.it/8A4QoInBs"
+},
+{
+  "id": 33,
+  "name": "Men's Sports Trainers",
+  "price": 310,
+  "description": "Durable trainers for workouts and active lifestyles.",
+  "image": "https://pin.it/4tFJ8hFPb"
+},
+{
+  "id": 34,
+  "name": "Women's Wedge Sandals",
+  "price": 210,
+  "description": "Fashionable wedge sandals offering style and comfort.",
+  "image": "https://pin.it/4Lz2G5slq"
+},
+{
+  "id": 35,
+  "name": "Classic Chelsea Boots",
+  "price": 380,
+  "description": "Versatile Chelsea boots with a timeless design.",
+  "image": "https://pin.it/3fHPm5fDu"
+},
+{
+  "id": 36,
+  "name": "Men's Leather Sandals",
+  "price": 180,
+  "description": "Comfortable leather sandals for casual occasions.",
+  "image": "https://pin.it/4dbEfJJKf"
+},
+{
+  "id": 37,
+  "name": "Women's Platform Sneakers",
+  "price": 260,
+  "description": "Trendy platform sneakers for stylish everyday wear.",
+  "image": "https://pin.it/2eopglGUH"
+},
+{
+  "id": 38,
+  "name": "Classic Oxford Shoes",
+  "price": 340,
+  "description": "Elegant Oxford shoes suitable for formal dressing.",
+  "image": "https://pin.it/7uoEAQ63S"
+},
+{
+  "id": 39,
+  "name": "Beach Flip-Flops",
+  "price": 70,
+  "description": "Lightweight flip-flops for relaxed and beach outings.",
+  "image": "https://pin.it/5C3LnBOxS"
+},
+{
+  "id": 40,
+  "name": "Women's Knee-High Boots",
+  "price": 420,
+  "description": "Elegant knee-high boots for fashionable outfits.",
+  "image": "https://pin.it/Zul62pwLV"
+}
+]
+
+  
+  "clothings": [],
+  "accessories": []
+}
