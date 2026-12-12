@@ -155,34 +155,94 @@ cartItems.addEventListener("click", (event) => {
     renderCart();
 });
 
-document.querySelectorAll(".product-card").forEach((card) => {
-    const button = card.querySelector("button");
-    if (!button) return;
+function bindAddToCartButtons() {
+    document.querySelectorAll(".product-card").forEach((card) => {
+        const button = card.querySelector("button");
+        if (!button) return;
 
-    button.addEventListener("click", () => {
-        const name = card.querySelector("h3").textContent.trim();
-        const priceText = card.querySelector("p").textContent;
-        const price = Number(priceText.replace(/[^0-9.]/g, ""));
-        const image = new URL(card.querySelector("img").getAttribute("src"), document.baseURI).href;
-        const id = name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-        const existingItem = cart.find((item) => item.id === id);
+        button.addEventListener("click", () => {
+            const name = card.querySelector("h3").textContent.trim();
+            const priceText = card.querySelector("p").textContent;
+            const price = Number(priceText.replace(/[^0-9.]/g, ""));
+            const image = card.querySelector("img").src;
+            const id = card.dataset.productId;
+            const existingItem = cart.find((item) => item.id === id);
 
-        if (existingItem) {
-            existingItem.quantity += 1;
-        } else {
-            cart.push({ id, name, price, image, quantity: 1 });
-        }
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ id, name, price, image, quantity: 1 });
+            }
 
-        saveCart();
-        renderCart();
-        openCart();
+            saveCart();
+            renderCart();
+            openCart();
 
-        button.textContent = "Added";
-        window.setTimeout(() => {
-            button.textContent = "Add to Cart";
-        }, 1000);
+            button.textContent = "Added";
+            window.setTimeout(() => {
+                button.textContent = "Add to Cart";
+            }, 1000);
+        });
     });
-});
+}
+
+async function loadProducts() {
+    const container = document.querySelector(".products-container");
+    if (!container) return;
+
+    try {
+        const script = document.querySelector('script[src$="/js/main.js"], script[src="js/main.js"]');
+        const jsonUrl = script
+            ? new URL("products.json", script.src)
+            : new URL("js/products.json", document.baseURI);
+        const response = await fetch(jsonUrl);
+        if (!response.ok) throw new Error("Could not load products.");
+
+        const data = await response.json();
+        const products = [
+            ...(data.bags || []).map((product) => ({ ...product, category: "bags" })),
+            ...(data.shoes || []).map((product) => ({ ...product, category: "shoes" }))
+        ];
+
+        container.replaceChildren();
+
+        products.forEach((product) => {
+            const card = document.createElement("article");
+            card.className = "product-card";
+            card.dataset.productId = `product-${product.id}`;
+
+            const image = document.createElement("img");
+            image.src = product.image;
+            image.alt = product.name;
+            image.onerror = () => {
+                image.src = product.category === "shoes"
+                    ? "../img/shoe.jpeg"
+                    : "../img/bag.jpeg";
+            };
+
+            const name = document.createElement("h3");
+            name.textContent = product.name;
+
+            const description = document.createElement("p");
+            description.textContent = product.description;
+
+            const price = document.createElement("strong");
+            price.textContent = formatPrice(product.price);
+
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = "Add to Cart";
+
+            card.append(image, name, description, price, button);
+            container.append(card);
+        });
+
+        bindAddToCartButtons();
+    } catch (error) {
+        container.textContent = "Products could not be loaded.";
+        console.error(error);
+    }
+}
 
 document.querySelectorAll(".nav-links a").forEach((link) => {
     link.addEventListener("click", () => {
@@ -192,3 +252,4 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
 });
 
 renderCart();
+loadProducts();
