@@ -1,563 +1,598 @@
 {
   "bags": [
-     {"id": 1,
-    "name": "Classic Leather Handbag",
-    "price": 180, 
-    "description": "A stylish leather handbag for everyday use.",
-    "image": "https://pin.it/6Bzbs954N"},
-
-    {"id": 2,
-     "name": "Ladies Shoulder Bag",
-      "price": 150, 
+    {
+      "id": 1,
+      "name": "Classic Leather Handbag",
+      "price": 180,
+      "description": "A stylish leather handbag for everyday use.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Ladies Shoulder Bag",
+      "price": 150,
       "description": "A fashionable shoulder bag for everyday outings.",
-       "image": "https://pin.it/KgeTiPnt3"},
-
-    {"id": 3,
-     "name": "Luxury Tote Bag", 
-     "price": 220, 
-     "description": "A spacious tote bag with an elegant design.", 
-     "image": "https://pin.it/30ynjJmYI"},
-
-    {"id": 4,
-     "name": "Mini Crossbody Bag", 
-     "price": 120, 
-     "description": "A compact crossbody bag for carrying essentials.", 
-     "image": "https://pin.it/24CyK8l8P"},
-
-    {"id": 5, 
-    "name": "Women's Backpack",
-     "price": 200, 
-     "description": "A comfortable backpack for school and travel.",
-      "image": "https://pin.it/6BsblKyQz"},
-
-    {"id": 6,
-     "name": "Designer Clutch Bag",
-      "price": 160, 
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Luxury Tote Bag",
+      "price": 220,
+      "description": "A spacious tote bag with an elegant design.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Mini Crossbody Bag",
+      "price": 120,
+      "description": "A compact crossbody bag for carrying essentials.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Women's Backpack",
+      "price": 200,
+      "description": "A comfortable backpack for school and travel.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Designer Clutch Bag",
+      "price": 160,
       "description": "A beautiful clutch for parties and special occasions.",
-       "image": "https://pin.it/6zpk4pnWt"},
-
-    {"id": 7, 
-    "name": "Travel Duffel Bag", 
-    "price": 280, 
-    "description": "A spacious bag suitable for weekend trips.",
-     "image": ""},
-
-    {"id": 8, 
-    "name": "Quilted Handbag",
-     "price": 190, 
-     "description": "A stylish quilted handbag with a modern look.", 
-     "image": "https://pin.it/1Y3jk9RRP"},
-
-    {"id": 9, 
-    "name": "Canvas Shopping Bag", 
-    "price": 80, 
-    "description": "A reusable canvas bag for shopping and daily errands.", 
-    "image": "https://pin.it/4WO3bjl3C"},
-
-    {"id": 10,
-     "name": "Bucket Bag", 
-     "price": 170, 
-     "description": "A trendy bucket bag with a spacious interior.",
-      "image": "https://pin.it/3xeSZm41H"},
-
-    {"id": 11, 
-    "name": "Men's Messenger Bag",
-     "price": 210, 
-     "description": "A practical messenger bag for work and everyday use.", 
-     "image": "https://pin.it/6CX8O5wJv"},
-
-    {"id": 12,
-     "name": "Laptop Bag",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Travel Duffel Bag",
+      "price": 280,
+      "description": "A spacious bag suitable for weekend trips.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Quilted Handbag",
+      "price": 190,
+      "description": "A stylish quilted handbag with a modern look.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Canvas Shopping Bag",
+      "price": 80,
+      "description": "A reusable canvas bag for shopping and daily errands.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Bucket Bag",
+      "price": 170,
+      "description": "A trendy bucket bag with a spacious interior.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Men's Messenger Bag",
+      "price": 210,
+      "description": "A practical messenger bag for work and everyday use.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Laptop Bag",
       "price": 250,
-       "description": "A protective bag designed for carrying laptops.", 
-       "image": "https://pin.it/20JVsbC0P"},
-
-    {"id": 13,
-     "name": "Woven Straw Bag", 
-     "price": 140,
-      "description": "A lightweight woven bag for casual outings.", 
-      "image": "https://pin.it/7ig8HVwzJ"},
-
-    {"id": 14,
-     "name": "Bowling Handbag", 
-     "price": 230,
+      "description": "A protective bag designed for carrying laptops.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Woven Straw Bag",
+      "price": 140,
+      "description": "A lightweight woven bag for casual outings.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Bowling Handbag",
+      "price": 230,
       "description": "A fashionable structured handbag for everyday styling.",
-       "image": "https://pin.it/7CyqrKuUn"},
-
-    {"id": 15,
-     "name": "Evening Bag", "price": 175, 
-     "description": "An elegant evening bag for formal events.",
-      "image": "https://pin.it/3ojFgbsfG"},
-
-    {"id": 16, 
-    "name": "Leather Tote Bag",
-     "price": 300,
-      "description": "A premium leather tote for work and outings.", 
-      "image": "https://pin.it/2wrVA8GzA"},
-
-    {"id": 17,
-     "name": "Mini Backpack",
-      "price": 135, 
-      "description": "A small fashionable backpack for everyday essentials.", 
-      "image": "https://pin.it/7yVbuCv4q"},
-
-    {"id": 18, 
-    "name": "Gym Sports Bag", 
-    "price": 190, 
-    "description": "A durable sports bag for gym and fitness activities.",
-     "image": "https://pin.it/7CytSEGzs"},
-
-    {"id": 19, 
-    "name": "Half-Moon Shoulder Bag",
-     "price": 165,
-      "description": "A modern curved shoulder bag for casual styling.", 
-      "image": "https://pin.it/4FzKTaHN3"},
-
-    {"id": 20,
-     "name": "Structured Satchel Bag", 
-     "price": 240, 
-     "description": "A structured satchel suitable for work and outings.", 
-     "image": "https://pin.it/1WVGFuvBQ"}
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Evening Bag",
+      "price": 175,
+      "description": "An elegant evening bag for formal events.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Leather Tote Bag",
+      "price": 300,
+      "description": "A premium leather tote for work and outings.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Mini Backpack",
+      "price": 135,
+      "description": "A small fashionable backpack for everyday essentials.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Gym Sports Bag",
+      "price": 190,
+      "description": "A durable sports bag for gym and fitness activities.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Half-Moon Shoulder Bag",
+      "price": 165,
+      "description": "A modern curved shoulder bag for casual styling.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Structured Satchel Bag",
+      "price": 240,
+      "description": "A structured satchel suitable for work and outings.",
+      "image": "https://i.pinimg.com/736x/33/38/c4/3338c4ea5bd8df8be351c89732d0bc11.jpg"
+    }
   ],
-  
-  
-  
-
-"shoes": [
-{
-  "id": 21,
-  "name": "Classic White Sneakers",
-  "price": 250,
-  "description": "Comfortable white sneakers for everyday wear.",
-  "image": "https://pin.it/5kYjCUO27"
-},
-{
-  "id": 22,
-  "name": "Elegant Women's Heels",
-  "price": 220,
-  "description": "Stylish heels perfect for parties and special occasions.",
-  "image": "https://pin.it/4OQCjq0DJ"
-},
-{
-  "id": 23,
-  "name": "Men's Leather Loafers",
-  "price": 280,
-  "description": "Smart leather loafers suitable for formal and casual outfits.",
-  "image": "https://pin.it/4TGm7GgtC"
-},
-{
-  "id": 24,
-  "name": "Women's Flat Sandals",
-  "price": 120,
-  "description": "Lightweight flat sandals for comfortable everyday use.",
-  "image": "https://pin.it/3VmdlxvvT"
-},
-{
-  "id": 25,
-  "name": "Running Sports Shoes",
-  "price": 300,
-  "description": "Lightweight sports shoes designed for running and exercise.",
-  "image": "https://pin.it/6IpwAUMGz"
-},
-{
-  "id": 26,
-  "name": "Classic Black Boots",
-  "price": 350,
-  "description": "Fashionable black boots suitable for different occasions.",
-  "image": "https://pin.it/NVkqwR3nX"
-},
-{
-  "id": 27,
-  "name": "Men's Casual Sneakers",
-  "price": 270,
-  "description": "Trendy casual sneakers for everyday activities.",
-  "image": "https://pin.it/5Zrg1gkbD"
-},
-{
-  "id": 28,
-  "name": "Women's Ballet Flats",
-  "price": 140,
-  "description": "Simple and elegant flats for comfortable daily wear.",
-  "image": "https://pin.it/4tFJ8hFPb"
-},
-{
-  "id": 29,
-  "name": "High Heel Sandals",
-  "price": 230,
-  "description": "Elegant heeled sandals for parties and outings.",
-  "image": "https://pin.it/3BLjCm1AY"
-},
-{
-  "id": 30,
-  "name": "Men's Formal Shoes",
-  "price": 320,
-  "description": "Classic formal shoes for office and special events.",
-  "image": "https://pin.it/249wCjrcp"
-},
-{
-  "id": 31,
-  "name": "Women's Ankle Boots",
-  "price": 290,
-  "description": "Stylish ankle boots for modern everyday outfits.",
-  "image": "https://pin.it/1WgWmEOEb"
-},
-{
-  "id": 32,
-  "name": "Slip-On Canvas Shoes",
-  "price": 160,
-  "description": "Easy-to-wear canvas shoes for casual outings.",
-  "image": "https://pin.it/8A4QoInBs"
-},
-{
-  "id": 33,
-  "name": "Men's Sports Trainers",
-  "price": 310,
-  "description": "Durable trainers for workouts and active lifestyles.",
-  "image": "https://pin.it/4tFJ8hFPb"
-},
-{
-  "id": 34,
-  "name": "Women's Wedge Sandals",
-  "price": 210,
-  "description": "Fashionable wedge sandals offering style and comfort.",
-  "image": "https://pin.it/4Lz2G5slq"
-},
-{
-  "id": 35,
-  "name": "Classic Chelsea Boots",
-  "price": 380,
-  "description": "Versatile Chelsea boots with a timeless design.",
-  "image": "https://pin.it/3fHPm5fDu"
-},
-{
-  "id": 36,
-  "name": "Men's Leather Sandals",
-  "price": 180,
-  "description": "Comfortable leather sandals for casual occasions.",
-  "image": "https://pin.it/4dbEfJJKf"
-},
-{
-  "id": 37,
-  "name": "Women's Platform Sneakers",
-  "price": 260,
-  "description": "Trendy platform sneakers for stylish everyday wear.",
-  "image": "https://pin.it/2eopglGUH"
-},
-{
-  "id": 38,
-  "name": "Classic Oxford Shoes",
-  "price": 340,
-  "description": "Elegant Oxford shoes suitable for formal dressing.",
-  "image": "https://pin.it/7uoEAQ63S"
-},
-{
-  "id": 39,
-  "name": "Beach Flip-Flops",
-  "price": 70,
-  "description": "Lightweight flip-flops for relaxed and beach outings.",
-  "image": "https://pin.it/5C3LnBOxS"
-},
-{
-  "id": 40,
-  "name": "Women's Knee-High Boots",
-  "price": 420,
-  "description": "Elegant knee-high boots for fashionable outfits.",
-  "image": "https://pin.it/Zul62pwLV"
-}
-],
-<<<<<<< HEAD:js/products.json
-  "clothings": [],
-  "accessories": []
-}
-=======
-
-  
+  "shoes": [
+    {
+      "id": 21,
+      "name": "Classic White Sneakers",
+      "price": 250,
+      "description": "Comfortable white sneakers for everyday wear.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Elegant Women's Heels",
+      "price": 220,
+      "description": "Stylish heels perfect for parties and special occasions.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Men's Leather Loafers",
+      "price": 280,
+      "description": "Smart leather loafers suitable for formal and casual outfits.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Women's Flat Sandals",
+      "price": 120,
+      "description": "Lightweight flat sandals for comfortable everyday use.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Running Sports Shoes",
+      "price": 300,
+      "description": "Lightweight sports shoes designed for running and exercise.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Classic Black Boots",
+      "price": 350,
+      "description": "Fashionable black boots suitable for different occasions.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Men's Casual Sneakers",
+      "price": 270,
+      "description": "Trendy casual sneakers for everyday activities.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Women's Ballet Flats",
+      "price": 140,
+      "description": "Simple and elegant flats for comfortable daily wear.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 29,
+      "name": "High Heel Sandals",
+      "price": 230,
+      "description": "Elegant heeled sandals for parties and outings.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 30,
+      "name": "Men's Formal Shoes",
+      "price": 320,
+      "description": "Classic formal shoes for office and special events.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 31,
+      "name": "Women's Ankle Boots",
+      "price": 290,
+      "description": "Stylish ankle boots for modern everyday outfits.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 32,
+      "name": "Slip-On Canvas Shoes",
+      "price": 160,
+      "description": "Easy-to-wear canvas shoes for casual outings.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 33,
+      "name": "Men's Sports Trainers",
+      "price": 310,
+      "description": "Durable trainers for workouts and active lifestyles.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 34,
+      "name": "Women's Wedge Sandals",
+      "price": 210,
+      "description": "Fashionable wedge sandals offering style and comfort.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 35,
+      "name": "Classic Chelsea Boots",
+      "price": 380,
+      "description": "Versatile Chelsea boots with a timeless design.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 36,
+      "name": "Men's Leather Sandals",
+      "price": 180,
+      "description": "Comfortable leather sandals for casual occasions.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Women's Platform Sneakers",
+      "price": 260,
+      "description": "Trendy platform sneakers for stylish everyday wear.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 38,
+      "name": "Classic Oxford Shoes",
+      "price": 340,
+      "description": "Elegant Oxford shoes suitable for formal dressing.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 39,
+      "name": "Beach Flip-Flops",
+      "price": 70,
+      "description": "Lightweight flip-flops for relaxed and beach outings.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    },
+    {
+      "id": 40,
+      "name": "Women's Knee-High Boots",
+      "price": 420,
+      "description": "Elegant knee-high boots for fashionable outfits.",
+      "image": "https://i.pinimg.com/736x/6d/fe/31/6dfe318e1697b4326c3722fbdfc9685b.jpg"
+    }
+  ],
   "clothings": [
-     {
-    "id": 41,
-    "name": "Classic White T-Shirt",
-    "price": 80,
-    "description": "Comfortable white cotton T-shirt for everyday wear.",
-    "image": "https://pin.it/5pLuyfclV"
-  },
-  {
-    "id": 42,
-    "name": "Black Casual T-Shirt",
-    "price": 85,
-    "description": "Stylish black T-shirt for casual occasions.",
-    "image": " https://pin.it/5aq0NZoft"
-  },
-  {
-    "id": 43,
-    "name": "Blue Denim Jacket",
-    "price": 250,
-    "description": "Fashionable denim jacket for everyday styling.",
-    "image": "https://pin.it/4a3kxmZrA"
-  },
-  {
-    "id": 44,
-    "name": "Elegant Summer Dress",
-    "price": 180,
-    "description": "Beautiful summer dress for ladies.",
-    "image": "https://pin.it/jDUKpR3Uz"
-  },
-  {
-    "id": 45,
-    "name": "Blue Denim Jeans",
-    "price": 200,
-    "description": "Classic blue jeans for casual outfits.",
-    "image": "https://pin.it/6ZXVvdRJQ"
-  },
-  {
-    "id": 46,
-    "name": "Black Formal Trousers",
-    "price": 160,
-    "description": "Smart black trousers for formal occasions.",
-    "image": "https://pin.it/2aHzxPAv4"
-  },
-  {
-    "id": 47,
-    "name": "Men's Polo Shirt",
-    "price": 120,
-    "description": "Classic polo shirt with a comfortable fit.",
-    "image": "https://pin.it/14MdpmDJd"
-  },
-  {
-    "id": 48,
-    "name": "Women's Blouse",
-    "price": 110,
-    "description": "Elegant blouse suitable for work and outings.",
-    "image": "https://pin.it/2XYCtg3sD"
-  },
-  {
-    "id": 49,
-    "name": "Hooded Sweatshirt",
-    "price": 190,
-    "description": "Warm and comfortable casual hoodie.",
-    "image": "https://pin.it/4k9uKILhe"
-  },
-  {
-    "id": 50,
-    "name": "Women's Black Skirt",
-    "price": 130,
-    "description": "Stylish black skirt for different occasions.",
-    "image": "https://pin.it/3QsaEBpXw"
-  },
-  {
-    "id": 51,
-    "name": "Men's Casual Shorts",
-    "price": 100,
-    "description": "Comfortable shorts for relaxed everyday wear.",
-    "image": "https://pin.it/4QBnmJ1LI"
-  },
-  {
-    "id": 52,
-    "name": "Women's Cardigan",
-    "price": 170,
-    "description": "Soft cardigan for a stylish layered look.",
-    "image": "https://pin.it/4vxexQwNm"
-  },
-  {
-    "id": 53,
-    "name": "Striped Shirt",
-    "price": 140,
-    "description": "Smart striped shirt for casual and formal wear.",
-    "image": "https://pin.it/6ydqWSXtj"
-  },
-  {
-    "id": 54,
-    "name": "Floral Maxi Dress",
-    "price": 220,
-    "description": "Beautiful floral maxi dress for special occasions.",
-    "image": "https://pin.it/dAkpyDnXI"
-  },
-  {
-    "id": 55,
-    "name": "Men's Suit",
-    "price": 500,
-    "description": "Elegant suit for business and formal events.",
-    "image": "https://pin.it/1zqVDRHJG"
-  },
-  {
-    "id": 56,
-    "name": "Women's Leggings",
-    "price": 90,
-    "description": "Stretchable leggings for comfort and movement.",
-    "image": "https://pin.it/40ND9WaHA"
-  },
-  {
-    "id": 57,
-    "name": "Denim Shorts",
-    "price": 130,
-    "description": "Trendy denim shorts for casual outfits.",
-    "image": "https://pin.it/20Eyj0ns5"
-  },
-  {
-    "id": 58,
-    "name": "Long Sleeve Shirt",
-    "price": 150,
-     "description": "Classic long sleeve shirt for everyday styling.",
-    "image": "https://pin.it/42bg5xLSd"
-  },
-  {
-    "id": 59,
-    "name": "Women's Jumpsuit",
-    "price": 230,
-    "description": "Modern jumpsuit for stylish outings.",
-    "image": "https://pin.it/6roI2KwIG"
-  },
-  {
-    "id": 60,
-    "name": "Casual Tracksuit",
-    "price": 280,
-    "description": "Matching tracksuit for comfortable everyday wear.",
-    "image": "https://pin.it/4111qSI6j"
-  }
-],
-  
+    {
+      "id": 41,
+      "name": "Classic White T-Shirt",
+      "price": 80,
+      "description": "Comfortable white cotton T-shirt for everyday wear.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 42,
+      "name": "Black Casual T-Shirt",
+      "price": 85,
+      "description": "Stylish black T-shirt for casual occasions.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 43,
+      "name": "Blue Denim Jacket",
+      "price": 250,
+      "description": "Fashionable denim jacket for everyday styling.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 44,
+      "name": "Elegant Summer Dress",
+      "price": 180,
+      "description": "Beautiful summer dress for ladies.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 45,
+      "name": "Blue Denim Jeans",
+      "price": 200,
+      "description": "Classic blue jeans for casual outfits.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 46,
+      "name": "Black Formal Trousers",
+      "price": 160,
+      "description": "Smart black trousers for formal occasions.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 47,
+      "name": "Men's Polo Shirt",
+      "price": 120,
+      "description": "Classic polo shirt with a comfortable fit.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 48,
+      "name": "Women's Blouse",
+      "price": 110,
+      "description": "Elegant blouse suitable for work and outings.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 49,
+      "name": "Hooded Sweatshirt",
+      "price": 190,
+      "description": "Warm and comfortable casual hoodie.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 50,
+      "name": "Women's Black Skirt",
+      "price": 130,
+      "description": "Stylish black skirt for different occasions.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 51,
+      "name": "Men's Casual Shorts",
+      "price": 100,
+      "description": "Comfortable shorts for relaxed everyday wear.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 52,
+      "name": "Women's Cardigan",
+      "price": 170,
+      "description": "Soft cardigan for a stylish layered look.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 53,
+      "name": "Striped Shirt",
+      "price": 140,
+      "description": "Smart striped shirt for casual and formal wear.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 54,
+      "name": "Floral Maxi Dress",
+      "price": 220,
+      "description": "Beautiful floral maxi dress for special occasions.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 55,
+      "name": "Men's Suit",
+      "price": 500,
+      "description": "Elegant suit for business and formal events.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 56,
+      "name": "Women's Leggings",
+      "price": 90,
+      "description": "Stretchable leggings for comfort and movement.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 57,
+      "name": "Denim Shorts",
+      "price": 130,
+      "description": "Trendy denim shorts for casual outfits.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 58,
+      "name": "Long Sleeve Shirt",
+      "price": 150,
+      "description": "Classic long sleeve shirt for everyday styling.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 59,
+      "name": "Women's Jumpsuit",
+      "price": 230,
+      "description": "Modern jumpsuit for stylish outings.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    },
+    {
+      "id": 60,
+      "name": "Casual Tracksuit",
+      "price": 280,
+      "description": "Matching tracksuit for comfortable everyday wear.",
+      "image": "https://i.pinimg.com/736x/61/8e/48/618e48b19f1ea9b9e83bc807c8931eff.jpg"
+    }
+  ],
   "accessories": [
     {
-    "id": 61,
-        "name": "Classic Wrist Watch",
-        "price": 150,
-        "description": "Stylish wrist watch for everyday use.",
-        "image": "https://pin.it/56NVb0wED"
+      "id": 61,
+      "name": "Classic Wrist Watch",
+      "price": 150,
+      "description": "Stylish wrist watch for everyday use.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 62,
-        "name": "Round Sunglasses",
-        "price": 85,
-        "description": "Fashionable sunglasses for a modern look.",
-        "image": "https://pin.it/441G83KDn"
+      "id": 62,
+      "name": "Round Sunglasses",
+      "price": 85,
+      "description": "Fashionable sunglasses for a modern look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 63,
-        "name": "Gold Necklace",
-        "price": 120,
-        "description": "Elegant necklace for special occasions.",
-        "image": "https://pin.it/49q23uSNe"
+      "id": 63,
+      "name": "Gold Necklace",
+      "price": 120,
+      "description": "Elegant necklace for special occasions.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 64,
-        "name": "Fashion Bracelet",
-        "price": 65,
-        "description": "Beautiful bracelet for everyday styling.",
-        "image": "https://pin.it/3drT3g9qT"
+      "id": 64,
+      "name": "Fashion Bracelet",
+      "price": 65,
+      "description": "Beautiful bracelet for everyday styling.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 65,
-        "name": "Pearl Earrings",
-        "price": 45,
-        "description": "Elegant earrings for a classy appearance.",
-        "image": "https://pin.it/6QK74IeSG"
+      "id": 65,
+      "name": "Pearl Earrings",
+      "price": 45,
+      "description": "Elegant earrings for a classy appearance.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 66,
-        "name": "Leather Belt",
-        "price": 75,
-        "description": "Classic belt for casual and formal outfits.",
-        "image": "https://pin.it/1Y1sb7Q3D"
+      "id": 66,
+      "name": "Leather Belt",
+      "price": 75,
+      "description": "Classic belt for casual and formal outfits.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 67,
-        "name": "Baseball Cap",
-        "price": 50,
-        "description": "Comfortable cap for everyday wear.",
-        "image": "https://pin.it/3eRtaHpll"
+      "id": 67,
+      "name": "Baseball Cap",
+      "price": 50,
+      "description": "Comfortable cap for everyday wear.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 68,
-        "name": "Silk Scarf",
-        "price": 60,
-        "description": "Soft scarf that adds beauty to any outfit.",
-        "image": "https://pin.it/1EhI3PrVo"
+      "id": 68,
+      "name": "Silk Scarf",
+      "price": 60,
+      "description": "Soft scarf that adds beauty to any outfit.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 69,
-        "name": "Leather Wallet",
-        "price": 90,
-        "description": "Practical wallet with multiple compartments.",
-        "image": "https://pin.it/117LzL3Z0"
+      "id": 69,
+      "name": "Leather Wallet",
+      "price": 90,
+      "description": "Practical wallet with multiple compartments.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 70,
-        "name": "Gold Ring",
-        "price": 55,
-        "description": "Beautiful ring for a fashionable look.",
-        "image": "https://pin.it/19PTSea8e"
+      "id": 70,
+      "name": "Gold Ring",
+      "price": 55,
+      "description": "Beautiful ring for a fashionable look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 71,
-        "name": "Smart Watch",
-        "price": 250,
-        "description": "Modern smartwatch for daily activities.",
-        "image": "https://pin.it/1YEaRNu30"
+      "id": 71,
+      "name": "Smart Watch",
+      "price": 250,
+      "description": "Modern smartwatch for daily activities.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 72,
-        "name": "Pearl Necklace",
-        "price": 110,
-        "description": "Beautiful pearl necklace for special events.",
-        "image": "https://pin.it/5CKlXczgV"
+      "id": 72,
+      "name": "Pearl Necklace",
+      "price": 110,
+      "description": "Beautiful pearl necklace for special events.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 73,
-        "name": "Hair Band",
-        "price": 25,
-        "description": "Stylish hair band for everyday hairstyles.",
-        "image": "https://pin.it/4vYbRKr1M"
+      "id": 73,
+      "name": "Hair Band",
+      "price": 25,
+      "description": "Stylish hair band for everyday hairstyles.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 74,
-        "name": "Leather Gloves",
-        "price": 80,
-        "description": "Elegant gloves for a stylish appearance.",
-        "image": "https://pin.it/4OovrrURr"
+      "id": 74,
+      "name": "Leather Gloves",
+      "price": 80,
+      "description": "Elegant gloves for a stylish appearance.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 75,
-        "name": "Fashion Brooch",
-        "price": 35,
-        "description": "Decorative brooch for clothing and accessories.",
-        "image": "https://pin.it/N6MqDn4TY"
+      "id": 75,
+      "name": "Fashion Brooch",
+      "price": 35,
+      "description": "Decorative brooch for clothing and accessories.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 76,
-        "name": "Travel Sunglasses",
-        "price": 95,
-        "description": "Stylish sunglasses for outdoor activities.",
-        "image": "https://pin.it/3pwt43eXU"
+      "id": 76,
+      "name": "Travel Sunglasses",
+      "price": 95,
+      "description": "Stylish sunglasses for outdoor activities.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 77,
-        "name": "Fashion Anklet",
-        "price": 40,
-         "description": "Beautiful anklet for a fashionable look.",
-        "image": "https://pin.it/5cey74QKT"
+      "id": 77,
+      "name": "Fashion Anklet",
+      "price": 40,
+      "description": "Beautiful anklet for a fashionable look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 78,
-        "name": "Men's Bracelet",
-        "price": 70,
-        "description": "Modern bracelet designed for men.",
-        "image": "https://pin.it/3THQtR5pK"
+      "id": 78,
+      "name": "Men's Bracelet",
+      "price": 70,
+      "description": "Modern bracelet designed for men.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 79,
-        "name": "Fashion Hair Clips",
-        "price": 20,
-        "description": "Beautiful clips for different hairstyles.",
-        "image": "https://pin.it/gRWZzF3bK"
+      "id": 79,
+      "name": "Fashion Hair Clips",
+      "price": 20,
+      "description": "Beautiful clips for different hairstyles.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     },
     {
-        "id": 80,
-        "name": "Luxury Wrist Watch",
-        "price": 300,
-        "description": "Premium watch for a sophisticated look.",
-        "image": "https://pin.it/4u1cEKUn6"
+      "id": 80,
+      "name": "Luxury Wrist Watch",
+      "price": 300,
+      "description": "Premium watch for a sophisticated look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Luxury Wrist Watch",
+      "price": 300,
+      "description": "Premium watch for a sophisticated look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Luxury Wrist Watch",
+      "price": 300,
+      "description": "Premium watch for a sophisticated look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Luxury Wrist Watch",
+      "price": 300,
+      "description": "Premium watch for a sophisticated look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
+    },
+    {
+      "id": 80,
+      "name": "Luxury Wrist Watch",
+      "price": 300,
+      "description": "Premium watch for a sophisticated look.",
+      "image": "https://i.pinimg.com/736x/c6/ce/51/c6ce511b028c7ef0c15335a3f7e69158.jpg"
     }
   ]
 }
-
-  
->>>>>>> 50db80c (add the products):products.json
