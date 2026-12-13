@@ -10,7 +10,7 @@
      "name": "Ladies Shoulder Bag",
       "price": 150, 
       "description": "A fashionable shoulder bag for everyday outings.",
-       "image": "https://pin.it/6Bzbs954N"},
+       "image": "https://pin.it/KgeTiPnt3"},
 
     {"id": 3,
      "name": "Luxury Tote Bag", 
@@ -40,7 +40,7 @@
     "name": "Travel Duffel Bag", 
     "price": 280, 
     "description": "A spacious bag suitable for weekend trips.",
-     "image": "https://pin.it/6zpk4pnWt"},
+     "image": ""},
 
     {"id": 8, 
     "name": "Quilted Handbag",
@@ -265,6 +265,299 @@
   "image": "https://pin.it/Zul62pwLV"
 }
 ],
+<<<<<<< HEAD:js/products.json
   "clothings": [],
   "accessories": []
 }
+=======
+
+  
+  "clothings": [
+     {
+    "id": 41,
+    "name": "Classic White T-Shirt",
+    "price": 80,
+    "description": "Comfortable white cotton T-shirt for everyday wear.",
+    "image": "https://pin.it/5pLuyfclV"
+  },
+  {
+    "id": 42,
+    "name": "Black Casual T-Shirt",
+    "price": 85,
+    "description": "Stylish black T-shirt for casual occasions.",
+    "image": " https://pin.it/5aq0NZoft"
+  },
+  {
+    "id": 43,
+    "name": "Blue Denim Jacket",
+    "price": 250,
+    "description": "Fashionable denim jacket for everyday styling.",
+    "image": "https://pin.it/4a3kxmZrA"
+  },
+  {
+    "id": 44,
+    "name": "Elegant Summer Dress",
+    "price": 180,
+    "description": "Beautiful summer dress for ladies.",
+    "image": "https://pin.it/jDUKpR3Uz"
+  },
+  {
+    "id": 45,
+    "name": "Blue Denim Jeans",
+    "price": 200,
+    "description": "Classic blue jeans for casual outfits.",
+    "image": "https://pin.it/6ZXVvdRJQ"
+  },
+  {
+    "id": 46,
+    "name": "Black Formal Trousers",
+    "price": 160,
+    "description": "Smart black trousers for formal occasions.",
+    "image": "https://pin.it/2aHzxPAv4"
+  },
+  {
+    "id": 47,
+    "name": "Men's Polo Shirt",
+    "price": 120,
+    "description": "Classic polo shirt with a comfortable fit.",
+    "image": "https://pin.it/14MdpmDJd"
+  },
+  {
+    "id": 48,
+    "name": "Women's Blouse",
+    "price": 110,
+    "description": "Elegant blouse suitable for work and outings.",
+    "image": "https://pin.it/2XYCtg3sD"
+  },
+  {
+    "id": 49,
+    "name": "Hooded Sweatshirt",
+    "price": 190,
+    "description": "Warm and comfortable casual hoodie.",
+    "image": "https://pin.it/4k9uKILhe"
+  },
+  {
+    "id": 50,
+    "name": "Women's Black Skirt",
+    "price": 130,
+    "description": "Stylish black skirt for different occasions.",
+    "image": "https://pin.it/3QsaEBpXw"
+  },
+  {
+    "id": 51,
+    "name": "Men's Casual Shorts",
+    "price": 100,
+    "description": "Comfortable shorts for relaxed everyday wear.",
+    "image": "https://pin.it/4QBnmJ1LI"
+  },
+  {
+    "id": 52,
+    "name": "Women's Cardigan",
+    "price": 170,
+    "description": "Soft cardigan for a stylish layered look.",
+    "image": "https://pin.it/4vxexQwNm"
+  },
+  {
+    "id": 53,
+    "name": "Striped Shirt",
+    "price": 140,
+    "description": "Smart striped shirt for casual and formal wear.",
+    "image": "https://pin.it/6ydqWSXtj"
+  },
+  {
+    "id": 54,
+    "name": "Floral Maxi Dress",
+    "price": 220,
+    "description": "Beautiful floral maxi dress for special occasions.",
+    "image": "https://pin.it/dAkpyDnXI"
+  },
+  {
+    "id": 55,
+    "name": "Men's Suit",
+    "price": 500,
+    "description": "Elegant suit for business and formal events.",
+    "image": "https://pin.it/1zqVDRHJG"
+  },
+  {
+    "id": 56,
+    "name": "Women's Leggings",
+    "price": 90,
+    "description": "Stretchable leggings for comfort and movement.",
+    "image": "https://pin.it/40ND9WaHA"
+  },
+  {
+    "id": 57,
+    "name": "Denim Shorts",
+    "price": 130,
+    "description": "Trendy denim shorts for casual outfits.",
+    "image": "https://pin.it/20Eyj0ns5"
+  },
+  {
+    "id": 58,
+    "name": "Long Sleeve Shirt",
+    "price": 150,
+     "description": "Classic long sleeve shirt for everyday styling.",
+    "image": "https://pin.it/42bg5xLSd"
+  },
+  {
+    "id": 59,
+    "name": "Women's Jumpsuit",
+    "price": 230,
+    "description": "Modern jumpsuit for stylish outings.",
+    "image": "https://pin.it/6roI2KwIG"
+  },
+  {
+    "id": 60,
+    "name": "Casual Tracksuit",
+    "price": 280,
+    "description": "Matching tracksuit for comfortable everyday wear.",
+    "image": "https://pin.it/4111qSI6j"
+  }
+],
+  
+  "accessories": [
+    {
+    "id": 61,
+        "name": "Classic Wrist Watch",
+        "price": 150,
+        "description": "Stylish wrist watch for everyday use.",
+        "image": "https://pin.it/56NVb0wED"
+    },
+    {
+        "id": 62,
+        "name": "Round Sunglasses",
+        "price": 85,
+        "description": "Fashionable sunglasses for a modern look.",
+        "image": "https://pin.it/441G83KDn"
+    },
+    {
+        "id": 63,
+        "name": "Gold Necklace",
+        "price": 120,
+        "description": "Elegant necklace for special occasions.",
+        "image": "https://pin.it/49q23uSNe"
+    },
+    {
+        "id": 64,
+        "name": "Fashion Bracelet",
+        "price": 65,
+        "description": "Beautiful bracelet for everyday styling.",
+        "image": "https://pin.it/3drT3g9qT"
+    },
+    {
+        "id": 65,
+        "name": "Pearl Earrings",
+        "price": 45,
+        "description": "Elegant earrings for a classy appearance.",
+        "image": "https://pin.it/6QK74IeSG"
+    },
+    {
+        "id": 66,
+        "name": "Leather Belt",
+        "price": 75,
+        "description": "Classic belt for casual and formal outfits.",
+        "image": "https://pin.it/1Y1sb7Q3D"
+    },
+    {
+        "id": 67,
+        "name": "Baseball Cap",
+        "price": 50,
+        "description": "Comfortable cap for everyday wear.",
+        "image": "https://pin.it/3eRtaHpll"
+    },
+    {
+        "id": 68,
+        "name": "Silk Scarf",
+        "price": 60,
+        "description": "Soft scarf that adds beauty to any outfit.",
+        "image": "https://pin.it/1EhI3PrVo"
+    },
+    {
+        "id": 69,
+        "name": "Leather Wallet",
+        "price": 90,
+        "description": "Practical wallet with multiple compartments.",
+        "image": "https://pin.it/117LzL3Z0"
+    },
+    {
+        "id": 70,
+        "name": "Gold Ring",
+        "price": 55,
+        "description": "Beautiful ring for a fashionable look.",
+        "image": "https://pin.it/19PTSea8e"
+    },
+    {
+        "id": 71,
+        "name": "Smart Watch",
+        "price": 250,
+        "description": "Modern smartwatch for daily activities.",
+        "image": "https://pin.it/1YEaRNu30"
+    },
+    {
+        "id": 72,
+        "name": "Pearl Necklace",
+        "price": 110,
+        "description": "Beautiful pearl necklace for special events.",
+        "image": "https://pin.it/5CKlXczgV"
+    },
+    {
+        "id": 73,
+        "name": "Hair Band",
+        "price": 25,
+        "description": "Stylish hair band for everyday hairstyles.",
+        "image": "https://pin.it/4vYbRKr1M"
+    },
+    {
+        "id": 74,
+        "name": "Leather Gloves",
+        "price": 80,
+        "description": "Elegant gloves for a stylish appearance.",
+        "image": "https://pin.it/4OovrrURr"
+    },
+    {
+        "id": 75,
+        "name": "Fashion Brooch",
+        "price": 35,
+        "description": "Decorative brooch for clothing and accessories.",
+        "image": "https://pin.it/N6MqDn4TY"
+    },
+    {
+        "id": 76,
+        "name": "Travel Sunglasses",
+        "price": 95,
+        "description": "Stylish sunglasses for outdoor activities.",
+        "image": "https://pin.it/3pwt43eXU"
+    },
+    {
+        "id": 77,
+        "name": "Fashion Anklet",
+        "price": 40,
+         "description": "Beautiful anklet for a fashionable look.",
+        "image": "https://pin.it/5cey74QKT"
+    },
+    {
+        "id": 78,
+        "name": "Men's Bracelet",
+        "price": 70,
+        "description": "Modern bracelet designed for men.",
+        "image": "https://pin.it/3THQtR5pK"
+    },
+    {
+        "id": 79,
+        "name": "Fashion Hair Clips",
+        "price": 20,
+        "description": "Beautiful clips for different hairstyles.",
+        "image": "https://pin.it/gRWZzF3bK"
+    },
+    {
+        "id": 80,
+        "name": "Luxury Wrist Watch",
+        "price": 300,
+        "description": "Premium watch for a sophisticated look.",
+        "image": "https://pin.it/4u1cEKUn6"
+    }
+  ]
+}
+
+  
+>>>>>>> 50db80c (add the products):products.json
