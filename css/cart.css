@@ -198,3 +198,24 @@ body.cart-open {
     color: #777168;
     font-size: 12px;
 }
+
+.cart-checkout {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 18px;
+    border: 1px solid #292621;
+    background: #292621;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.cart-checkout:hover,
+.cart-checkout:focus-visible {
+    border-color: #9a6b3f;
+    background: #9a6b3f;
+    outline: none;
+}
