@@ -16,7 +16,17 @@ let cart = loadCart();
 function loadCart() {
     try {
         const savedCart = JSON.parse(localStorage.getItem(CART_STORAGE_KEY));
-        return Array.isArray(savedCart) ? savedCart : [];
+        if (!Array.isArray(savedCart)) return [];
+
+        return savedCart.map((item) => ({
+            ...item,
+            price: Number(item.price),
+            quantity: Number(item.quantity)
+        })).filter((item) =>
+            Number.isFinite(item.price) &&
+            Number.isFinite(item.quantity) &&
+            item.quantity > 0
+        );
     } catch {
         return [];
     }
@@ -27,12 +37,14 @@ function saveCart() {
 }
 
 function formatPrice(price) {
-    return `GH\u20B5 ${price.toFixed(2)}`;
+    const numericPrice = Number(price);
+    return `GH\u20B5 ${(Number.isFinite(numericPrice) ? numericPrice : 0).toFixed(2)}`;
 }
 
 function renderCart() {
-    const itemCount = cart.reduce((total, item) => total + item.quantity, 0);
-    const subtotal = cart.reduce((total, item) => total + item.price * item.quantity, 0);
+    const itemCount = cart.reduce((total, item) => total + Number(item.quantity), 0);
+    const subtotal = cart.reduce((total, item) =>
+        total + Number(item.price) * Number(item.quantity), 0);
 
     cartCount.textContent = itemCount;
     cartTrigger.setAttribute(
@@ -62,7 +74,7 @@ function renderCart() {
         name.textContent = item.name;
 
         const price = document.createElement("p");
-        price.textContent = formatPrice(item.price);
+        price.textContent = `${formatPrice(item.price)} × ${item.quantity} = ${formatPrice(item.price * item.quantity)}`;
 
         details.append(name, price);
 
@@ -162,7 +174,7 @@ function bindAddToCartButtons() {
 
         button.addEventListener("click", () => {
             const name = card.querySelector("h3").textContent.trim();
-            const priceText = card.querySelector("p").textContent;
+            const priceText = card.querySelector("strong").textContent;
             const price = Number(priceText.replace(/[^0-9.]/g, ""));
             const image = card.querySelector("img").src;
             const id = card.dataset.productId;
@@ -171,7 +183,7 @@ function bindAddToCartButtons() {
             if (existingItem) {
                 existingItem.quantity += 1;
             } else {
-                cart.push({ id, name, price, image, quantity: 1 });
+                cart.push({ id, name, price: Number(price), image, quantity: 1 });
             }
 
             saveCart();
