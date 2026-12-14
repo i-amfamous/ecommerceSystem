@@ -224,13 +224,8 @@ async function loadProducts() {
             card.dataset.productId = `product-${product.id}`;
 
             const image = document.createElement("img");
-            image.src = product.image;
+            image.src = new URL(product.image, jsonUrl).href;
             image.alt = product.name;
-            image.onerror = () => {
-                image.src = product.category === "shoes"
-                    ? "../img/shoe.jpeg"
-                    : "../img/bag.jpeg";
-            };
 
             const name = document.createElement("h3");
             name.textContent = product.name;
