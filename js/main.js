@@ -1,5 +1,6 @@
 const CART_STORAGE_KEY = "aurelle-cart";
 
+// SELECTING MY HTML IDS AND CLASSES
 const cartTrigger = document.querySelector("#cart-trigger");
 const cartPanel = document.querySelector("#cart-panel");
 const cartBackdrop = document.querySelector("#cart-backdrop");
