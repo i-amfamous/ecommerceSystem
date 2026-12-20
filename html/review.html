@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f6f2">
+    <title>Review Order | AURELLE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+    <header class="checkout-header">
+        <a class="checkout-brand" href="../index.html">AURELLE</a>
+        <nav class="checkout-progress" aria-label="Checkout progress">
+            <a class="progress-step progress-step-done" href="./checkout.html"><span>&#10003;</span> Details</a>
+            <span class="progress-line" aria-hidden="true"></span>
+            <span class="progress-step progress-step-active" id="review-step-badge"><span>2</span> Review</span>
+        </nav>
+        <a class="return-link" href="./shop.html">Back to shop</a>
+    </header>
+
+    <main class="checkout-main">
+        <div class="checkout-intro" id="review-intro">
+            <h1>Review order</h1>
+        </div>
+
+        <div class="checkout-layout" id="review-layout">
+            <div class="review-details" id="review-details">
+                <p class="checkout-notice" id="missing-details-notice" role="status" hidden>
+                    Please enter your contact and delivery details first.
+                    <a href="./checkout.html">Go to checkout</a>
+                </p>
+
+                <section class="checkout-card" id="contact-review-card" aria-labelledby="review-contact-heading">
+                    <div class="card-header-row">
+                        <h2 class="card-title" id="review-contact-heading">Contact &amp; delivery</h2>
+                        <a class="text-link" href="./checkout.html">Edit</a>
+                    </div>
+                    <dl class="review-list">
+                        <div class="review-row">
+                            <dt>Name</dt>
+                            <dd id="review-name">-</dd>
+                        </div>
+                        <div class="review-row">
+                            <dt>Email</dt>
+                            <dd id="review-email">-</dd>
+                        </div>
+                        <div class="review-row">
+                            <dt>Phone</dt>
+                            <dd id="review-phone">-</dd>
+                        </div>
+                        <div class="review-row">
+                            <dt>Address</dt>
+                            <dd id="review-address">-</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <section class="checkout-card" id="method-review-card" aria-labelledby="review-method-heading">
+                    <div class="card-header-row">
+                        <h2 class="card-title" id="review-method-heading">Delivery &amp; payment</h2>
+                        <a class="text-link" href="./checkout.html">Edit</a>
+                    </div>
+                    <dl class="review-list">
+                        <div class="review-row">
+                            <dt>Delivery</dt>
+                            <dd id="review-delivery">-</dd>
+                        </div>
+                        <div class="review-row">
+                            <dt>Payment</dt>
+                            <dd id="review-payment">-</dd>
+                        </div>
+                    </dl>
+                </section>
+
+                <div class="review-actions">
+                    <button class="primary-button" type="button" id="confirm-order-button">
+                        Place order
+                    </button>
+                    <a class="secondary-button" href="./checkout.html">Back to details</a>
+                </div>
+            </div>
+
+            <aside class="order-panel" aria-labelledby="order-heading">
+                <div class="order-panel-heading">
+                    <h2 id="order-heading">Order summary <span id="item-count">(0)</span></h2>
+                    <span class="currency-tag">GH₵</span>
+                </div>
+
+                <div class="empty-cart-message" id="empty-cart-message" hidden>
+                    <p>Your bag is empty.</p>
+                    <a class="primary-button" href="./shop.html">Back to shop</a>
+                </div>
+
+                <ul class="order-items" id="order-items" aria-live="polite"></ul>
+
+                <div class="order-totals" id="order-totals">
+                    <div><span>Subtotal</span><strong id="subtotal">GH₵ 0.00</strong></div>
+                    <div><span>Delivery</span><strong id="delivery-cost">Free</strong></div>
+                    <div class="order-total"><span>Total</span><strong id="order-total">GH₵ 0.00</strong></div>
+                </div>
+
+                <a class="edit-bag-link" id="edit-bag-link" href="./shop.html">Edit bag</a>
+            </aside>
+        </div>
+
+        <section class="confirmation-card" id="confirmation-card" aria-labelledby="confirmation-heading" hidden>
+            <div class="confirmation-header">
+                <div class="confirmation-mark" aria-hidden="true">
+                    <svg class="lucide lucide-circle-check" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                        <circle class="confirm-circle" cx="12" cy="12" r="10" pathLength="1" />
+                        <path class="confirm-check" d="m9 12 2 2 4-4" pathLength="1" />
+                    </svg>
+                </div>
+                <h1 id="confirmation-heading">Order confirmed</h1>
+                <p class="confirmation-reference">Order reference: <strong id="order-reference">AUR-2026-0000</strong></p>
+                <p class="confirmation-message">Thank you for shopping with Aurelle. Your order summary is below.</p>
+            </div>
+
+            <dl class="review-list confirmation-summary">
+                <div class="review-row">
+                    <dt>Order date</dt>
+                    <dd id="confirmed-date">-</dd>
+                </div>
+                <div class="review-row">
+                    <dt>Recipient</dt>
+                    <dd id="confirmed-name">-</dd>
+                </div>
+                <div class="review-row">
+                    <dt>Delivery address</dt>
+                    <dd id="confirmed-address">-</dd>
+                </div>
+                <div class="review-row">
+                    <dt>Delivery</dt>
+                    <dd id="confirmed-delivery">-</dd>
+                </div>
+                <div class="review-row">
+                    <dt>Payment</dt>
+                    <dd id="confirmed-payment">-</dd>
+                </div>
+                <div class="review-row">
+                    <dt>Total</dt>
+                    <dd id="confirmed-total">GH₵ 0.00</dd>
+                </div>
+            </dl>
+
+            <ul class="order-items confirmation-items" id="confirmed-items"></ul>
+
+            <div class="confirmation-actions">
+                <button class="secondary-button" type="button" id="print-receipt-button">
+                    <svg class="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                        <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6" />
+                        <rect x="6" y="14" width="12" height="8" rx="1" />
+                    </svg>
+                    Print receipt
+                </button>
+                <a class="primary-button" href="./shop.html">Continue shopping</a>
+            </div>
+
+            <article class="print-receipt" aria-hidden="true">
+                <div class="receipt-accent-bar"></div>
+
+                <header class="receipt-masthead">
+                    <div>
+                        <p class="receipt-brand">AURELLE</p>
+                        <p class="receipt-subtitle">Official Order Receipt</p>
+                        <p class="receipt-store-info">Accra, Ghana &middot; orders@aurelle.com</p>
+                    </div>
+                    <div class="receipt-status-block">
+                        <span class="receipt-status-pill">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="m9 12 2 2 4-4" />
+                            </svg>
+                            Order Confirmed
+                        </span>
+                        <p class="receipt-meta-line"><span>Reference</span> <strong id="receipt-reference">AUR-2026-0000</strong></p>
+                        <p class="receipt-meta-line"><span>Date</span> <strong id="receipt-date">-</strong></p>
+                    </div>
+                </header>
+
+                <section class="receipt-info-grid">
+                    <div class="receipt-info-box">
+                        <h2>Customer &amp; Delivery</h2>
+                        <p class="receipt-info-primary" id="receipt-name">-</p>
+                        <p id="receipt-email">-</p>
+                        <p id="receipt-phone">-</p>
+                        <p id="receipt-address">-</p>
+                    </div>
+                    <div class="receipt-info-box">
+                        <h2>Order Details</h2>
+                        <dl class="receipt-detail-list">
+                            <div>
+                                <dt>Delivery method</dt>
+                                <dd id="receipt-delivery">-</dd>
+                            </div>
+                            <div>
+                                <dt>Payment method</dt>
+                                <dd id="receipt-payment">-</dd>
+                            </div>
+                            <div>
+                                <dt>Currency</dt>
+                                <dd>Ghana Cedis (GH₵)</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </section>
+
+                <table class="receipt-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th class="num">Qty</th>
+                            <th class="num">Unit Price</th>
+                            <th class="num">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody id="receipt-items-body"></tbody>
+                </table>
+
+                <div class="receipt-totals-wrap">
+                    <dl class="receipt-totals">
+                        <div>
+                            <dt>Subtotal</dt>
+                            <dd id="receipt-subtotal">GH₵ 0.00</dd>
+                        </div>
+                        <div>
+                            <dt>Delivery</dt>
+                            <dd id="receipt-delivery-cost">Free</dd>
+                        </div>
+                        <div class="receipt-grand-total">
+                            <dt>Total</dt>
+                            <dd id="receipt-total">GH₵ 0.00</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <footer class="receipt-footer">
+                    <p>Thank you for shopping with Aurelle.</p>
+                    <p>Please keep this receipt for your order records.</p>
+                </footer>
+            </article>
+        </section>
+
+        <footer class="checkout-footer">
+            <span>&copy; 2026 AURELLE</span>
+        </footer>
+    </main>
+
+    <script src="../js/checkout-common.js"></script>
+    <script src="../js/review.js"></script>
+</body>
+</html>

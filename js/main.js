@@ -168,35 +168,175 @@ cartItems.addEventListener("click", (event) => {
     renderCart();
 });
 
-function bindAddToCartButtons() {
-    document.querySelectorAll(".product-card").forEach((card) => {
-        const button = card.querySelector("button");
+const CATEGORY_META = {
+    all: {
+        heading: "Featured Products",
+        subtitle: "Explore our selected fashion pieces."
+    },
+    bags: {
+        heading: "Bags",
+        subtitle: "Handbags, totes, backpacks, and everyday carry."
+    },
+    shoes: {
+        heading: "Shoes",
+        subtitle: "Sneakers, loafers, heels, and boots for every step."
+    },
+    clothing: {
+        heading: "Clothing",
+        subtitle: "Tailored silhouettes and everyday wardrobe staples."
+    },
+    accessories: {
+        heading: "Accessories",
+        subtitle: "Watches, jewelry, eyewear, and finishing details."
+    }
+};
+
+let allProducts = [];
+let activeCategory = "all";
+let productsBound = false;
+
+function normalizeCategory(value) {
+    const cleaned = String(value || "").replace(/^#/, "").trim().toLowerCase();
+    if (cleaned === "clothings") return "clothing";
+    return Object.prototype.hasOwnProperty.call(CATEGORY_META, cleaned) ? cleaned : "all";
+}
+
+function getCategoryFromLocation() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has("category")) {
+        return normalizeCategory(params.get("category"));
+    }
+    return normalizeCategory(window.location.hash);
+}
+
+function bindProductGridActions(container) {
+    if (productsBound) return;
+    productsBound = true;
+
+    container.addEventListener("click", (event) => {
+        const button = event.target.closest(".product-card button");
         if (!button) return;
 
-        button.addEventListener("click", () => {
-            const name = card.querySelector("h3").textContent.trim();
-            const priceText = card.querySelector("strong").textContent;
-            const price = Number(priceText.replace(/[^0-9.]/g, ""));
-            const image = card.querySelector("img").src;
-            const id = card.dataset.productId;
-            const existingItem = cart.find((item) => item.id === id);
+        const card = button.closest(".product-card");
+        if (!card) return;
 
-            if (existingItem) {
-                existingItem.quantity += 1;
-            } else {
-                cart.push({ id, name, price: Number(price), image, quantity: 1 });
-            }
+        const name = card.querySelector("h3").textContent.trim();
+        const priceText = card.querySelector("strong").textContent;
+        const price = Number(priceText.replace(/[^0-9.]/g, ""));
+        const image = card.querySelector("img").src;
+        const id = card.dataset.productId;
+        const existingItem = cart.find((item) => item.id === id);
 
-            saveCart();
-            renderCart();
-            openCart();
+        if (existingItem) {
+            existingItem.quantity += 1;
+        } else {
+            cart.push({ id, name, price: Number(price), image, quantity: 1 });
+        }
 
-            button.textContent = "Added";
-            window.setTimeout(() => {
-                button.textContent = "Add to Cart";
-            }, 1000);
-        });
+        saveCart();
+        renderCart();
+        openCart();
+
+        button.textContent = "Added";
+        window.setTimeout(() => {
+            button.textContent = "Add to Cart";
+        }, 1000);
     });
+}
+
+function renderProducts(category = "all") {
+    const container = document.querySelector(".products-container");
+    if (!container) return;
+
+    activeCategory = normalizeCategory(category);
+
+    const heading = document.querySelector("#products-heading");
+    const subtitle = document.querySelector("#products-subtitle");
+    const meta = CATEGORY_META[activeCategory] || CATEGORY_META.all;
+    if (heading) heading.textContent = meta.heading;
+    if (subtitle) subtitle.textContent = meta.subtitle;
+
+    document.querySelectorAll(".category-filter").forEach((button) => {
+        const isSelected = button.dataset.category === activeCategory;
+        button.classList.toggle("is-active", isSelected);
+        button.setAttribute("aria-pressed", String(isSelected));
+    });
+
+    const visibleProducts = activeCategory === "all"
+        ? allProducts
+        : allProducts.filter((product) => product.category === activeCategory);
+
+    container.replaceChildren();
+
+    if (visibleProducts.length === 0) {
+        const empty = document.createElement("p");
+        empty.textContent = "No products available in this category yet.";
+        container.append(empty);
+        return;
+    }
+
+    visibleProducts.forEach((product) => {
+        const card = document.createElement("article");
+        card.className = "product-card";
+        card.dataset.productId = `product-${product.id}`;
+        card.dataset.category = product.category;
+
+        const image = document.createElement("img");
+        image.src = product.resolvedImage;
+        image.alt = product.name;
+        image.loading = "lazy";
+
+        const name = document.createElement("h3");
+        name.textContent = product.name;
+
+        const description = document.createElement("p");
+        description.textContent = product.description;
+
+        const price = document.createElement("strong");
+        price.textContent = formatPrice(product.price);
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "Add to Cart";
+
+        card.append(image, name, description, price, button);
+        container.append(card);
+    });
+
+    bindProductGridActions(container);
+}
+
+function selectCategory(category, { scrollToProducts = false, updateHash = false } = {}) {
+    const normalized = normalizeCategory(category);
+    renderProducts(normalized);
+
+    if (updateHash) {
+        const nextHash = normalized === "all" ? "#products-section" : `#${normalized}`;
+        if (window.location.hash !== nextHash) {
+            history.replaceState(null, "", nextHash);
+        }
+    }
+
+    if (scrollToProducts) {
+        const productsSection = document.querySelector("#products-section");
+        if (productsSection) {
+            productsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    }
+}
+
+function deduplicateById(items, category, jsonUrl) {
+    const seen = new Set();
+    return items.reduce((list, product) => {
+        if (!product || seen.has(product.id)) return list;
+        seen.add(product.id);
+        list.push({
+            ...product,
+            category,
+            resolvedImage: new URL(product.image, jsonUrl).href
+        });
+        return list;
+    }, []);
 }
 
 async function loadProducts() {
@@ -212,45 +352,51 @@ async function loadProducts() {
         if (!response.ok) throw new Error("Could not load products.");
 
         const data = await response.json();
-        const products = [
-            ...(data.bags || []).map((product) => ({ ...product, category: "bags" })),
-            ...(data.shoes || []).map((product) => ({ ...product, category: "shoes" }))
+        allProducts = [
+            ...deduplicateById(data.bags || [], "bags", jsonUrl),
+            ...deduplicateById(data.shoes || [], "shoes", jsonUrl),
+            ...deduplicateById(data.clothings || [], "clothing", jsonUrl),
+            ...deduplicateById(data.accessories || [], "accessories", jsonUrl)
         ];
 
-        container.replaceChildren();
+        const initialCategory = getCategoryFromLocation();
+        renderProducts(initialCategory);
 
-        products.forEach((product) => {
-            const card = document.createElement("article");
-            card.className = "product-card";
-            card.dataset.productId = `product-${product.id}`;
-
-            const image = document.createElement("img");
-            image.src = new URL(product.image, jsonUrl).href;
-            image.alt = product.name;
-
-            const name = document.createElement("h3");
-            name.textContent = product.name;
-
-            const description = document.createElement("p");
-            description.textContent = product.description;
-
-            const price = document.createElement("strong");
-            price.textContent = formatPrice(product.price);
-
-            const button = document.createElement("button");
-            button.type = "button";
-            button.textContent = "Add to Cart";
-
-            card.append(image, name, description, price, button);
-            container.append(card);
-        });
-
-        bindAddToCartButtons();
+        if (initialCategory !== "all") {
+            const productsSection = document.querySelector("#products-section");
+            if (productsSection) {
+                productsSection.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+        }
     } catch (error) {
         container.textContent = "Products could not be loaded.";
         console.error(error);
     }
 }
+
+document.querySelectorAll('#category-container .category-card[data-category]').forEach((card) => {
+    card.addEventListener("click", (event) => {
+        event.preventDefault();
+        selectCategory(card.dataset.category, { scrollToProducts: true, updateHash: true });
+    });
+});
+
+document.querySelectorAll(".category-filter[data-category]").forEach((button) => {
+    button.addEventListener("click", () => {
+        selectCategory(button.dataset.category, { updateHash: true });
+    });
+});
+
+window.addEventListener("hashchange", () => {
+    const hashCategory = normalizeCategory(window.location.hash);
+    if (window.location.hash === "#products-section") {
+        selectCategory("all");
+        return;
+    }
+    if (hashCategory !== "all") {
+        selectCategory(hashCategory, { scrollToProducts: true });
+    }
+});
 
 document.querySelectorAll(".nav-links a").forEach((link) => {
     link.addEventListener("click", () => {
