@@ -58,8 +58,8 @@
 
     function getDeliveryLabel(deliveryFee) {
         return Number(deliveryFee) === 25
-            ? "Express delivery (1-2 business days) - GH\u20B5 25.00"
-            : "Standard delivery (3-5 business days) - Free";
+            ? "Express delivery \u00B7 1 to 2 business days \u00B7 GH\u20B5 25.00"
+            : "Standard delivery \u00B7 3 to 5 business days \u00B7 Free";
     }
 
     function getPaymentLabel(paymentValue) {

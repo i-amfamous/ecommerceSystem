@@ -193,7 +193,6 @@ const CATEGORY_META = {
 
 let allProducts = [];
 let activeCategory = "all";
-let productsBound = false;
 
 function normalizeCategory(value) {
     const cleaned = String(value || "").replace(/^#/, "").trim().toLowerCase();
@@ -210,8 +209,8 @@ function getCategoryFromLocation() {
 }
 
 function bindProductGridActions(container) {
-    if (productsBound) return;
-    productsBound = true;
+    if (!container || container.dataset.cartBound === "true") return;
+    container.dataset.cartBound = "true";
 
     container.addEventListener("click", (event) => {
         const button = event.target.closest(".product-card button");
@@ -405,5 +404,150 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
     });
 });
 
+const newsletterForm = document.querySelector("#newsletter-form");
+const newsletterStatus = document.querySelector("#newsletter-status");
+
+if (newsletterForm && newsletterStatus) {
+    newsletterForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!newsletterForm.reportValidity()) return;
+
+        newsletterStatus.textContent = "Thank you for subscribing to Aurelle updates.";
+        newsletterStatus.hidden = false;
+        newsletterForm.reset();
+    });
+}
+
+function initReviewsCarousel() {
+    const carousel = document.querySelector("#reviews-carousel");
+    const track = document.querySelector("#reviews-track");
+    const dotsContainer = document.querySelector("#reviews-dots");
+    const prevButton = document.querySelector("#reviews-prev");
+    const nextButton = document.querySelector("#reviews-next");
+    if (!carousel || !track || !dotsContainer) return;
+
+    const originalCards = Array.from(track.querySelectorAll(".review-card"));
+    const total = originalCards.length;
+    if (total === 0) return;
+
+    // Clone leading cards so forward looping wraps without jumping backwards.
+    const cloneCount = Math.min(3, total);
+    for (let i = 0; i < cloneCount; i += 1) {
+        const clone = originalCards[i].cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        track.append(clone);
+    }
+
+    const dotButtons = originalCards.map((_, index) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "review-dot";
+        dot.setAttribute("aria-label", `Show review ${index + 1}`);
+        dot.addEventListener("click", () => {
+            goToSlide(index);
+            restartAutoplay();
+        });
+        dotsContainer.append(dot);
+        return dot;
+    });
+
+    let currentIndex = 0;
+    let autoplayTimer = null;
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function getStepWidth() {
+        const firstCard = track.querySelector(".review-card");
+        if (!firstCard) return 0;
+        const gap = parseFloat(window.getComputedStyle(track).gap) || 0;
+        return firstCard.getBoundingClientRect().width + gap;
+    }
+
+    function updateDots(activeIndex) {
+        const normalized = ((activeIndex % total) + total) % total;
+        dotButtons.forEach((dot, idx) => {
+            const isActive = idx === normalized;
+            dot.classList.toggle("is-active", isActive);
+            dot.setAttribute("aria-current", isActive ? "true" : "false");
+        });
+    }
+
+    function applyTransform(animate = true) {
+        track.style.transition = animate ? "" : "none";
+        track.style.transform = `translateX(-${currentIndex * getStepWidth()}px)`;
+        updateDots(currentIndex);
+    }
+
+    function goToSlide(nextIndex, animate = true) {
+        currentIndex = nextIndex;
+        applyTransform(animate);
+    }
+
+    function nextSlide() {
+        if (currentIndex >= total) {
+            currentIndex = 0;
+            applyTransform(false);
+            track.getBoundingClientRect();
+        }
+        goToSlide(currentIndex + 1, true);
+    }
+
+    function prevSlide() {
+        if (currentIndex <= 0) {
+            currentIndex = total;
+            applyTransform(false);
+            track.getBoundingClientRect();
+        }
+        goToSlide(currentIndex - 1, true);
+    }
+
+    track.addEventListener("transitionend", () => {
+        if (currentIndex >= total) {
+            currentIndex = currentIndex % total;
+            applyTransform(false);
+        }
+    });
+
+    function stopAutoplay() {
+        if (autoplayTimer) {
+            window.clearInterval(autoplayTimer);
+            autoplayTimer = null;
+        }
+    }
+
+    function startAutoplay() {
+        if (prefersReducedMotion || autoplayTimer) return;
+        autoplayTimer = window.setInterval(nextSlide, 3600);
+    }
+
+    function restartAutoplay() {
+        stopAutoplay();
+        startAutoplay();
+    }
+
+    if (prevButton) {
+        prevButton.addEventListener("click", () => {
+            prevSlide();
+            restartAutoplay();
+        });
+    }
+
+    if (nextButton) {
+        nextButton.addEventListener("click", () => {
+            nextSlide();
+            restartAutoplay();
+        });
+    }
+
+    carousel.addEventListener("mouseenter", stopAutoplay);
+    carousel.addEventListener("mouseleave", startAutoplay);
+    carousel.addEventListener("focusin", stopAutoplay);
+    carousel.addEventListener("focusout", startAutoplay);
+    window.addEventListener("resize", () => applyTransform(false));
+
+    applyTransform(false);
+    startAutoplay();
+}
+
 renderCart();
+initReviewsCarousel();
 loadProducts();

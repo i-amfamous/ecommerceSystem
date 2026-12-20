@@ -25,10 +25,10 @@
             <img class="menu-icon" src="./img/menu-line.svg" alt="">
         </label>
         <ul id="primary-navigation" class="nav-links">
-            <li><a href="./index.html">HOME</a></li>
-            <li><a href="./html/shop.html">SHOP</a></li>
-            <li><a href="./html/shop.html#category-section">COLLECTIONS</a></li>
-            <li><a href="./html/shop.html#products-section">FEATURED</a></li>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./html/shop.html">Shop</a></li>
+            <li><a href="./html/shop.html#category-section">Collections</a></li>
+            <li><a href="./html/shop.html#products-section">Featured</a></li>
         </ul>
         <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Open shopping cart, 0 items" aria-controls="cart-panel" aria-expanded="false">
             <img src="./img/shopping-cart-2-line.svg" alt="">
@@ -57,9 +57,271 @@
         <div class="hero-container">
             <h1>Elevate your everyday style</h1>
             <p>Discover timeless products crafted with premium quality and attention to detail.</p>
-            <a href="./html/shop.html" class="hero-button">SHOP NOW</a>
+            <a href="./html/shop.html" class="hero-button">Shop now</a>
         </div>
     </section>
+
+    <main>
+        <section class="home-statement" aria-labelledby="home-statement-heading">
+            <div class="home-container statement-inner">
+                <h2 id="home-statement-heading">Timeless design, built around the pieces you reach for every day.</h2>
+                <p>
+                    Aurelle brings together structured leather goods, effortless tailoring, and refined accents made to move through every season.
+                </p>
+            </div>
+        </section>
+
+        <section class="home-section home-lookbook" aria-label="Seasonal lookbook">
+            <div class="home-container">
+                <div class="lookbook-grid">
+                    <a class="lookbook-card" href="./html/shop.html#clothing">
+                        <img src="./img/woman model.jpeg" alt="Women's tailored jacket and structured handbag" loading="lazy">
+                        <div class="lookbook-overlay">
+                            <h3>Women's Edit</h3>
+                            <p>Tailored outerwear, warm neutrals, and structured bags built for daily polish.</p>
+                            <span class="lookbook-cta">Explore Women</span>
+                        </div>
+                    </a>
+
+                    <a class="lookbook-card" href="./html/shop.html#clothing">
+                        <img src="./img/man model.jpeg" alt="Men's ribbed knitwear and tailored trousers" loading="lazy">
+                        <div class="lookbook-overlay">
+                            <h3>Men's Edit</h3>
+                            <p>Relaxed knitwear, crisp shirting, and clean silhouettes for effortless dressing.</p>
+                            <span class="lookbook-cta">Explore Men</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section home-atelier" aria-labelledby="home-atelier-heading">
+            <div class="home-container atelier-grid">
+                <div class="atelier-media">
+                    <img src="./img/accessories.jpeg" alt="Aurelle gold jewelry and signature accessories" loading="lazy">
+                </div>
+                <div class="atelier-copy">
+                    <h2 id="home-atelier-heading">Designed with Intention</h2>
+                    <p>
+                        Every piece in our collection is chosen for material integrity, balanced proportions, and quiet versatility. From morning routines to evening gatherings, Aurelle keeps your wardrobe cohesive.
+                    </p>
+                    <div class="atelier-pillars">
+                        <div class="pillar-item">
+                            <h3>Material Craft</h3>
+                            <p>Structured leather, soft knits, and lasting hardware.</p>
+                        </div>
+                        <div class="pillar-item">
+                            <h3>Everyday Balance</h3>
+                            <p>Clean lines made to pair seamlessly across outfits.</p>
+                        </div>
+                        <div class="pillar-item">
+                            <h3>Thoughtful Service</h3>
+                            <p>Nationwide delivery with simple Mobile Money and card checkout.</p>
+                        </div>
+                    </div>
+                    <a class="atelier-button" href="./html/shop.html">Visit the Store</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section home-reviews" id="reviews" aria-labelledby="home-reviews-heading">
+            <div class="home-container">
+                <div class="reviews-header-row">
+                    <div class="reviews-header">
+                        <h2 id="home-reviews-heading">What Clients Say</h2>
+                        <p>Trusted by shoppers for everyday quality, clean fits, and thoughtful delivery.</p>
+                    </div>
+                    <div class="reviews-controls">
+                        <button class="review-nav-button" type="button" id="reviews-prev" aria-label="Previous review">&larr;</button>
+                        <button class="review-nav-button" type="button" id="reviews-next" aria-label="Next review">&rarr;</button>
+                    </div>
+                </div>
+
+                <div class="reviews-carousel" id="reviews-carousel">
+                    <div class="reviews-viewport">
+                        <div class="reviews-track" id="reviews-track">
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "The leather handbag holds its shape all day and pairs easily with everything in my wardrobe. Delivery in Accra took less than two days."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Ama Mensah</strong>
+                                    <span>Accra</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "Ordering was effortless from cart to review, and having a printable receipt right after checkout made tracking my gift order easy."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Kwame Boateng</strong>
+                                    <span>Kumasi</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "The knitwear feels substantial without being heavy, and the neutral tones look even better in person than in the photos."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Efua Owusu</strong>
+                                    <span>Takoradi</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "Bought the men's loafers for work and ended up wearing them all weekend. Comfortable right out of the box with crisp stitching."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Kojo Appiah</strong>
+                                    <span>Tema</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "The gold layered necklace has a refined weight to it and elevates simple white tees instantly. Packaging felt thoughtful and secure."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Akosua Darko</strong>
+                                    <span>Cape Coast</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "Express delivery came right on schedule. Being able to review every item and choose Mobile Money made checkout smooth."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Yaw Frimpong</strong>
+                                    <span>Tamale</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "The suede tote fits my laptop and daily essentials without looking bulky. Easily my favorite everyday bag this year."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Abena Sarpong</strong>
+                                    <span>Accra</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "Clean tailoring on the formal trousers and very breathable cotton shirts. Everything arrived neatly folded and true to size."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Kofi Tetteh</strong>
+                                    <span>Ho</span>
+                                </div>
+                            </article>
+
+                            <article class="review-card">
+                                <div class="review-stars" aria-label="5 out of 5 stars">
+                                    <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                                </div>
+                                <blockquote>
+                                    "Ordered matching accessories and heels for a weekend event. Quality matched boutique standards and customer care was prompt."
+                                </blockquote>
+                                <div class="review-author">
+                                    <strong>Nana Adjei</strong>
+                                    <span>Koforidua</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="reviews-dots" id="reviews-dots" aria-label="Review slide indicators"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section home-faq" id="faq" aria-labelledby="home-faq-heading">
+            <div class="home-container faq-grid">
+                <div class="faq-intro">
+                    <h2 id="home-faq-heading">Frequently Asked Questions</h2>
+                    <p>Clear answers on delivery timelines, payment options, and placing an order with Aurelle.</p>
+                    <a class="lookbook-link" href="./html/shop.html">Start Shopping</a>
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>How long does delivery take?</summary>
+                        <p>Standard delivery takes 3 to 5 business days at no cost. Express delivery arrives within 1 to 2 business days for GH₵ 25.00.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>What payment methods are supported?</summary>
+                        <p>You can choose Mobile Money (MTN, Telecel, or AT) or debit/credit card (Visa or Mastercard) during checkout.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I review my order details before placing it?</summary>
+                        <p>Yes. After entering your delivery details, you move to a dedicated review page where you can check every item and edit your information before confirming.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Can I get a copy of my receipt?</summary>
+                        <p>Yes. Once your order is confirmed, click Print receipt to print or save a formatted PDF copy with your order reference and itemized totals.</p>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>How do I edit items in my bag?</summary>
+                        <p>Open the Cart drawer from the top navigation bar at any time to adjust quantities, remove items, or jump straight to checkout.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section home-newsletter" aria-labelledby="home-newsletter-heading">
+            <div class="home-container newsletter-box">
+                <div class="newsletter-copy">
+                    <h2 id="home-newsletter-heading">Stay in the Know</h2>
+                    <p>Receive early updates on seasonal releases, restocks, and new lookbooks.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <label class="sr-only" for="newsletter-email">Email address</label>
+                    <input
+                        id="newsletter-email"
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="newsletter-status" id="newsletter-status" role="status" hidden></p>
+            </div>
+        </section>
+    </main>
     <footer id="footer">
     <div class="footer-container">
         <div class="footer-column">
@@ -80,8 +342,8 @@
             <h3>Information</h3>
             <ul>
                 <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-                <li><a href="#">FAQ</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
             </ul>
         </div>
 
@@ -97,7 +359,7 @@
     </div>
 
     <p id="copyright">
-        &copy; 2026 AURELLE. All Rights reserved.
+        &copy; 2026 AURELLE. All rights reserved.
     </p>
 </footer>
     <script src="./js/main.js"></script>

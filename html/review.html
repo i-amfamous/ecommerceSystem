@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f8f6f2">
+    <meta name="theme-color" content="#f7f4ef">
     <title>Review Order | AURELLE</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -161,37 +161,27 @@
             </div>
 
             <article class="print-receipt" aria-hidden="true">
-                <div class="receipt-accent-bar"></div>
-
                 <header class="receipt-masthead">
-                    <div>
-                        <p class="receipt-brand">AURELLE</p>
-                        <p class="receipt-subtitle">Official Order Receipt</p>
-                        <p class="receipt-store-info">Accra, Ghana &middot; orders@aurelle.com</p>
-                    </div>
-                    <div class="receipt-status-block">
-                        <span class="receipt-status-pill">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <circle cx="12" cy="12" r="10" />
-                                <path d="m9 12 2 2 4-4" />
-                            </svg>
-                            Order Confirmed
-                        </span>
-                        <p class="receipt-meta-line"><span>Reference</span> <strong id="receipt-reference">AUR-2026-0000</strong></p>
-                        <p class="receipt-meta-line"><span>Date</span> <strong id="receipt-date">-</strong></p>
-                    </div>
+                    <p class="receipt-brand">AURELLE</p>
+                    <p class="receipt-store-info">Accra, Ghana &middot; orders@aurelle.com</p>
                 </header>
+
+                <div class="receipt-meta">
+                    <p><span>Order reference</span> <strong id="receipt-reference">AUR-2026-0000</strong></p>
+                    <p><span>Date</span> <strong id="receipt-date">-</strong></p>
+                    <p><span>Status</span> <strong>Confirmed</strong></p>
+                </div>
 
                 <section class="receipt-info-grid">
                     <div class="receipt-info-box">
-                        <h2>Customer &amp; Delivery</h2>
+                        <h2>Delivered to</h2>
                         <p class="receipt-info-primary" id="receipt-name">-</p>
                         <p id="receipt-email">-</p>
                         <p id="receipt-phone">-</p>
                         <p id="receipt-address">-</p>
                     </div>
                     <div class="receipt-info-box">
-                        <h2>Order Details</h2>
+                        <h2>Order details</h2>
                         <dl class="receipt-detail-list">
                             <div>
                                 <dt>Delivery method</dt>
@@ -214,7 +204,7 @@
                         <tr>
                             <th>Item</th>
                             <th class="num">Qty</th>
-                            <th class="num">Unit Price</th>
+                            <th class="num">Unit price</th>
                             <th class="num">Amount</th>
                         </tr>
                     </thead>
